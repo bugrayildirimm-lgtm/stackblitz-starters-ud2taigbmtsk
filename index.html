@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Özel Güngören Sürücü Kursu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-2">
+                        <i class="fa-solid fa-car-side text-[#005a8d] text-3xl"></i>
+                        <div>
+                            <span class="block text-xl font-bold text-[#005a8d] leading-none">ÖZEL GÜNGÖREN</span>
+                            <span class="block text-sm font-medium text-gray-500">Sürücü Kursu</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-[#005a8d] font-semibold hover:text-[#f3a10d] transition">Ana Sayfa</a>
+                    <a href="#" class="text-gray-600 font-semibold hover:text-[#005a8d] transition">Hakkımızda</a>
+                    <a href="#" class="text-gray-600 font-semibold hover:text-[#005a8d] transition">Hizmetler</a>
+                    <a href="#" class="text-gray-600 font-semibold hover:text-[#005a8d] transition">Galeri</a>
+                    <a href="#" class="text-gray-600 font-semibold hover:text-[#005a8d] transition">İletişim</a>
+                    <a href="#" class="bg-[#f3a10d] text-white px-5 py-2 rounded-full font-bold hover:bg-[#d88e0a] transition shadow-lg">Hemen Kaydol</a>
+                </div>
+
+                <div class="flex items-center md:hidden">
+                    <button onclick="toggleMenu()" class="text-gray-600 hover:text-[#005a8d] focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#" class="block px-3 py-2 text-[#005a8d] font-bold">Ana Sayfa</a>
+                <a href="#" class="block px-3 py-2 text-gray-600 hover:text-[#005a8d]">Hakkımızda</a>
+                <a href="#" class="block px-3 py-2 text-gray-600 hover:text-[#005a8d]">Hizmetler</a>
+                <a href="#" class="block px-3 py-2 text-gray-600 hover:text-[#005a8d]">İletişim</a>
+                <a href="#" class="block w-full text-center bg-[#f3a10d] text-white px-5 py-3 rounded-lg font-bold mt-4">Hemen Kaydol</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="relative bg-[#005a8d] text-white">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="relative max-w-7xl mx-auto px-4 py-24 sm:px-6 lg:px-8 flex flex-col items-center text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Güngören’in Güvenli Sürücüleri Burada Yetişiyor</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl text-gray-100">Modern araçlarımız ve uzman eğitmenlerimizle ilk sınavda ehliyetinizi alın. Trafiğe güvenle çıkın.</p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <button class="bg-[#f3a10d] text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-[#d88e0a] transition shadow-lg">
+                    Kayıt Ol & Bilgi Al
+                </button>
+                <button class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-[#005a8d] transition">
+                    Hizmetlerimizi İncele
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-[#005a8d]">Eğitimlerimiz</h2>
+                <p class="mt-4 text-gray-600">İhtiyacınız olan ehliyet sınıfını seçin, profesyonel eğitime başlayın.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-[#005a8d] rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fa-solid fa-car text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">B Sınıfı (Otomobil)</h3>
+                    <p class="text-gray-600 mb-4">Manuel ve otomatik vites seçenekleriyle, akan trafikte birebir direksiyon eğitimi.</p>
+                    <a href="#" class="text-[#f3a10d] font-bold hover:underline">Detaylı Bilgi →</a>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-[#005a8d] rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fa-solid fa-motorcycle text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">A / A1 / A2 (Motosiklet)</h3>
+                    <p class="text-gray-600 mb-4">Başlangıçtan ileri seviyeye kadar tam korumalı ekipmanlarla güvenli sürüş eğitimi.</p>
+                    <a href="#" class="text-[#f3a10d] font-bold hover:underline">Detaylı Bilgi →</a>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition">
+                    <div class="w-14 h-14 bg-[#005a8d] rounded-full flex items-center justify-center text-white mb-6">
+                        <i class="fa-solid fa-truck text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">C / CE (Kamyon & Tır)</h3>
+                    <p class="text-gray-600 mb-4">Ticari araç kullanımında kariyer yapmak isteyenler için profesyonel eğitim.</p>
+                    <a href="#" class="text-[#f3a10d] font-bold hover:underline">Detaylı Bilgi →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-[#2c3e50] text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2">
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-car-side text-[#f3a10d] text-2xl"></i>
+                    <span class="text-xl font-bold">ÖZEL GÜNGÖREN</span>
+                </div>
+                <p class="text-gray-400 max-w-sm">İstanbul Valiliği onayıyla, güvenli sürücüler yetiştiriyoruz. Güngören'in en köklü sürücü kursu.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-4">Hızlı Linkler</h4>
+                <ul class="space-y-2 text-gray-400">
+                    <li><a href="#" class="hover:text-white">Ana Sayfa</a></li>
+                    <li><a href="#" class="hover:text-white">Hakkımızda</a></li>
+                    <li><a href="#" class="hover:text-white">Sıkça Sorulan Sorular</a></li>
+                    <li><a href="#" class="hover:text-white">İletişim</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-4">İletişim</h4>
+                <p class="text-gray-400 mb-2"><i class="fa-solid fa-location-dot mr-2"></i> Güngören, İstanbul</p>
+                <p class="text-gray-400 mb-2"><i class="fa-solid fa-phone mr-2"></i> 0212 XXX XX XX</p>
+                <p class="text-gray-400"><i class="fa-solid fa-envelope mr-2"></i> info@gungorensk.com</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t border-gray-700 text-center text-gray-500 text-sm">
+            &copy; 2024 Özel Güngören Sürücü Kursu. Tüm hakları saklıdır.
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
